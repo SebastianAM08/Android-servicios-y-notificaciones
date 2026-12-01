@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android 8 - Servicios y Notificaciones</string>
+    <string name="menu_titulo">Ejercicios de Servicios, Notificaciones y BroadcastReceiver (PDF 8)</string>
+    <string name="btn_ej1">Ej 1: ServicioContador (1 al 10 en Logcat)</string>
+    <string name="btn_ej2">Ej 2: ServicioOperacion (Factorial de entero)</string>
+    <string name="btn_ej3">Ej 3: ServicioDescarga (10 archivos)</string>
+    <string name="btn_ej4">Ej 4: ServicioOperacion (Cuadrado de Double)</string>
+    <string name="btn_ej5">Ej 5: Notificación con acciones (Ver / Cancelar)</string>
+    <string name="btn_ej6">Ej 6: Notificación con BigPictureStyle</string>
+    <string name="btn_ej7">Ej 7: ReceptorCargador (BroadcastReceiver)</string>
+    <string name="btn_ej8">Ej 8: ReceptorModoAvion (BroadcastReceiver)</string>
+</resources>
